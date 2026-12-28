@@ -1,21 +1,17 @@
-# What is CNN (Convolution Neural Network)?
----
+# Convolutional Neural Network (CNN)
 
 ## Application
 - Pattern recognition
 
-## Implimentation
-using a 3*3 pixel and the slide(convo) until all the end
+## How it works
+### Convolution
+- A 3×3 filter slides across the image until it reaches the end.
+- The output is an array of numbers showing how closely each part of the image matches the filter.
+- More filters with different shapes (patterns) can be added.
 
-It will give a array of number how closely our image matches our filter.
-
-We can add more filter as well with different shape (Pattern)
-
-Pooling: 
-First layer: Process of combining all the array output of the filter
-
-Second layer: A bit deeper, more abstract filter (Door, window) --> Output is still a array
-
-n layer: able to all more filter, determine what will shwo or regnoize
-
-
+### Pooling and layers
+| Layer | What happens |
+|---|---|
+| First | Combines the array outputs of the filters |
+| Second | Deeper, more abstract filters (door, window); the output is still an array |
+| nth | More filters can be added, which determine what is shown or recognised |

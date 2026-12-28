@@ -1,79 +1,42 @@
-# 📚 SelfLearning Notes
+# SelfLearning
 
-**Welcome to my learning repo!**  
-This repo is my personal space to **record, organize, and revisit everything I learn** during my free time.  
+My notes from university, Coursera and online study, including handwritten notes.
 
----
+## How to add a note
+1. Drop anything (PDF, photo, rough text) into [`_inbox/`](_inbox/).
+2. To write one yourself, copy [`_templates/note.md`](_templates/note.md) into a topic folder.
+3. Name it in `lowercase-with-hyphens.md` and add it to the index below.
 
-## 🔹 About
+Filing rules are in [`AGENTS.md`](AGENTS.md).
 
-- Focuses on topics like **Java, Python, AI/ML, LLMs**, and more.  
-- Notes include **examples, code snippets, and diagrams**.  
-- Structured for **quick reference and self-study**.  
-
----
-
-## 🛠️ Topics Covered
-
-### Java
-- JVM  
-- JavaDoc  
-- Datatype  
-- DataConvert  
-- Operations 
-- Integer Cache  
+## Index
 
 ### AI
-- Mixture of Experts (MoE)  
-- What is AI engineer?
-- Quantization  
-- GraphRAG  
-- KV Cache  
+| Area | Notes |
+|---|---|
+| LLM internals | [KV cache](AI/kv-cache.md) · [Mixture of experts](AI/mixture-of-experts.md) · [Quantization](AI/quantization.md) |
+| Serving | [vLLM](AI/vllm.md) · [vLLM performance](AI/vllm-performance.md) |
+| Applications | [AI engineer role](AI/ai-engineer.md) · [Knowledge graphs](AI/knowledge-graph.md) · [PDF extraction](AI/pdf-extraction.md) · [Prompt injection](AI/prompt-injection.md) |
+| Machine learning | [CNN](AI/cnn.md) · [Tree learning](AI/tree-learning.md) |
 
-### Projects & Demos
-- AI Agents / RAG Assistant  
-- Email Automation Agent  
-- Robotics with AI + OpenCV  
+### Java
+[JVM](Java/jvm.md) · [Data types](Java/data-types.md) · [Data conversion](Java/data-conversion.md) · [Integer cache](Java/integer-cache.md) · [Operations](Java/operations.md) · [Javadoc](Java/javadoc.md)
 
----
+### Systems
+- [Networking intro](Network/intro.md) ([RTT plot script](Network/scripts/plot_rtt.py))
+- [OS/161](Operating_System/os161.md)
+- [Docker](Backend/docker.md)
 
-## 🗂️ Repository Structure
+### Projects
+- [Buy the dip evaluation](Projects/Buy_the_dip/README.md)
+- [QQQ LEAPS call strategy](Projects/LEAPS_Call/README.md)
 
+## Layout
 ```
 SelfLearning/
-├── Java/            # Java basics notes
-├── AI/           # AI and ML concepts
-└── README.md        # This file
+├── _inbox/        unsorted material
+├── _templates/    note template
+├── AI/  Backend/  Java/  Network/  Operating_System/
+│   └── handwritten/   PDFs, added per topic when needed
+└── Projects/
 ```
-
-> **Tip:** Browse folders to explore topics; code examples are ready to copy & run.
-
----
-
-## 💡 How to Use
-
-1. Open the folder for the topic you want to study.  
-2. Read Markdown files (`.md`) for structured notes.  
-3. View diagrams in `images/` for visual explanations.  
-4. Use code snippets to practice on your own machine.  
-
----
-
-## ⚡ Tips for Future Updates
-
-- **Add new folders** for major topics; README rarely needs changes.  
-- Minor files can stay in folders — no need to update README each time.  
-- Keep notes **concise** with bullet points for clarity.  
-- Add diagrams/screenshots in `images/` and reference them in your `.md` files.
-
----
-
-## 🤝 Contributing
-
-This is a personal learning repo — contributions aren’t required, but **feedback and tips are welcome**.  
-
----
-
-## 📌 License
-
-Use freely for **personal learning and reference**.
